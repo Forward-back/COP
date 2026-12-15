@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="360" viewBox="0 0 1200 360"
+     role="img" aria-labelledby="title desc"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <title id="title">408 计算机组成原理学习笔记</title>
+  <desc id="desc">按湖科大网课章节整理的计算机组成原理笔记，共 8 章、158 篇 Markdown 和 157 篇 PDF。</desc>
+
+  <!-- background -->
+  <rect width="1200" height="360" rx="24" fill="#F6F4ED"/>
+
+  <!-- left: identity -->
+  <g id="identity">
+    <rect x="64" y="40" width="36" height="4" rx="2" fill="#C1492E"/>
+    <text x="64" y="76" font-size="18" font-weight="600" letter-spacing="1.2"
+          fill="#667085">408 · 计算机组成原理 · 湖科大网课</text>
+
+    <text x="64" y="146" font-size="62" font-weight="800"
+          fill="#161A1D" letter-spacing="-1">计算机组成原理</text>
+
+    <text x="64" y="196" font-size="34" font-weight="700" fill="#161A1D">学习笔记</text>
+    <text x="232" y="194" font-size="19" fill="#667085">可检索 Markdown · 可打印 PDF</text>
+
+    <text x="64" y="242" font-size="21" fill="#475467">按湖科大网课章节整理，覆盖 408 计算机组成原理核心考点</text>
+    <text x="64" y="270" font-size="21" fill="#475467">每章提供知识树与推荐路线，每篇含公式、图示与易错点</text>
+
+    <line x1="64" y1="296" x2="680" y2="296" stroke="#D7D1C3" stroke-width="1"/>
+
+    <text x="64" y="330" font-size="20" fill="#475467">
+      <tspan font-weight="700" fill="#161A1D">8 章</tspan>
+      <tspan> · </tspan>
+      <tspan font-weight="700" fill="#161A1D">158 篇 Markdown</tspan>
+      <tspan> · </tspan>
+      <tspan font-weight="700" fill="#161A1D">157 篇 PDF</tspan>
+    </text>
+  </g>
+
+  <!-- right: chapter index -->
+  <g id="chapter-index">
+    <rect x="720" y="26" width="416" height="308" rx="20" fill="#161A1D"/>
+
+    <text x="744" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="16" letter-spacing="1.1" fill="#A7B0B8">CHAPTER INDEX</text>
+    <text x="1112" y="64" text-anchor="end" font-size="16" fill="#A7B0B8">8 CHAPTERS</text>
+    <line x1="744" y1="78" x2="1112" y2="78" stroke="#343C44" stroke-width="1"/>
+
+    <g id="chapter-grid">
+      <g transform="translate(744 90)">
+        <rect width="178" height="50" rx="10" fill="#232A30"/>
+        <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="16" fill="#E07856">01</text>
+        <text x="45" y="31" font-size="20" font-weight="600" fill="#F7F5EF">概论</text>
+      </g>
+      <g transform="translate(934 90)">
+        <rect width="178" height="50" rx="10" fill="#232A30"/>
+        <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="16" fill="#E07856">02</text>
+        <text x="45" y="31" font-size="20" font-weight="600" fill="#F7F5EF">数据表示</text>
+      </g>
+
+      <g transform="translate(744 147)">
+        <rect width="178" height="50" rx="10" fill="#232A30"/>
+        <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="16" fill="#E07856">03</text>
+        <text x="45" y="31" font-size="20" font-weight="600" fill="#F7F5EF">运算器</text>
+      </g>
+      <g transform="translate(934 147)">
+        <rect width="178" height="50" rx="10" fill="#232A30"/>
+        <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="16" fill="#E07856">04</text>
+        <text x="45" y="31" font-size="20" font-weight="600" fill="#F7F5EF">存储器</text>
+      </g>
+
+      <g transform="translate(744 204)">
+        <rect width="178" height="50" rx="10" fill="#232A30"/>
+        <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="16" fill="#E07856">05</text>
+        <text x="45" y="31" font-size="20" font-weight="600" fill="#F7F5EF">指令系统</text>
+      </g>
+      <g transform="translate(934 204)">
+        <rect width="178" height="50" rx="10" fill="#232A30"/>
+        <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="16" fill="#E07856">06</text>
+        <text x="45" y="31" font-size="20" font-weight="600" fill="#F7F5EF">CPU</text>
+      </g>
+
+      <g transform="translate(744 261)">
+        <rect width="178" height="50" rx="10" fill="#232A30"/>
+        <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="16" fill="#E07856">07</text>
+        <text x="45" y="31" font-size="20" font-weight="600" fill="#F7F5EF">总线</text>
+      </g>
+      <g transform="translate(934 261)">
+        <rect width="178" height="50" rx="10" fill="#232A30"/>
+        <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="16" fill="#E07856">08</text>
+        <text x="45" y="31" font-size="20" font-weight="600" fill="#F7F5EF">I/O 系统</text>
+      </g>
+    </g>
+  </g>
+</svg>
