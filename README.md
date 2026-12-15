@@ -32,7 +32,7 @@ git clone https://github.com/Forward-back/COP.git
 ```
 
 - **Markdown**：用 [Obsidian](https://obsidian.md/) 打开仓库根目录作为 vault，支持 wikilink 跳转与完整导航；也兼容 Typora、VS Code，图片使用相对路径 `images/`
-- **PDF**：直接进入 `_导出/PDF/`，按章节目录查找；已按 A4 排版，适合打印与平板阅读
+- **PDF**：直接进入 `PDF/`，按章节目录查找；已按 A4 排版，适合打印与平板阅读
 
 ## 笔记结构
 
@@ -55,7 +55,7 @@ git clone https://github.com/Forward-back/COP.git
 ├── 七、总线/                   # 01–03 总线模块 + 章 README
 ├── 八、IO系统/                 # 01 IO控制方式 + 章 README
 ├── images/                     # Markdown 插图
-├── _导出/PDF/                  # 157 篇 PDF（保留导出时的目录层级）
+├── PDF/                        # 157 篇 PDF（保留导出时的目录层级）
 ├── assets/readme/              # 根 README 视觉素材
 └── README.md
 ```
